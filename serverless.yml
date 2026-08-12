@@ -1,5 +1,5 @@
 org: ajitsinghnegi1
-app: aws-node-http-api-project
+# app: aws-node-http-api-project
 service: aws-node-http-api-project
 
 provider:
